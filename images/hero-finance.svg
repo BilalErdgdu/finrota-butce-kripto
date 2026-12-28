@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Kişisel bütçe ve finans grafiği illüstrasyonu">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="18" fill="url(#bgGrad)"/>
+  <g stroke="#334155" stroke-width="1" opacity="0.6">
+    <line x1="50" y1="100" x2="590" y2="100"/>
+    <line x1="50" y1="170" x2="590" y2="170"/>
+    <line x1="50" y1="240" x2="590" y2="240"/>
+    <line x1="50" y1="310" x2="590" y2="310"/>
+  </g>
+  <!-- Çubuk grafikler -->
+  <g opacity="0.85">
+    <rect x="82" y="245" width="42" height="95" rx="6" fill="#0d9488"/>
+    <rect x="162" y="210" width="42" height="130" rx="6" fill="#0284c7"/>
+    <rect x="242" y="232" width="42" height="108" rx="6" fill="#10b981"/>
+    <rect x="322" y="175" width="42" height="165" rx="6" fill="#0ea5e9"/>
+    <rect x="402" y="148" width="42" height="192" rx="6" fill="#10b981"/>
+    <rect x="482" y="112" width="42" height="228" rx="6" fill="#38bdf8"/>
+  </g>
+  <!-- Trend çizgisi -->
+  <polyline points="103,225 183,188 263,205 343,152 423,126 503,92" fill="none" stroke="url(#lineGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#f8fafc" stroke="#10b981" stroke-width="3">
+    <circle cx="103" cy="225" r="6"/><circle cx="183" cy="188" r="6"/>
+    <circle cx="263" cy="205" r="6"/><circle cx="343" cy="152" r="6"/>
+    <circle cx="423" cy="126" r="6"/><circle cx="503" cy="92" r="7"/>
+  </g>
+  <!-- Kart etiketi -->
+  <rect x="52" y="34" width="215" height="44" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="72" y="61" font-family="sans-serif" font-size="14" font-weight="700" fill="#10b981">50 / 30 / 20 BÜTÇE PLANI</text>
+  <rect x="410" y="34" width="178" height="44" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="430" y="61" font-family="sans-serif" font-size="14" font-weight="700" fill="#38bdf8">RİSK &amp; BİRİKİM ANALİZİ</text>
+  <text x="52" y="382" font-family="sans-serif" font-size="13" fill="#94a3b8">FinRota • Örnek Tasarruf ve Varlık Büyümesi Görselleştirmesi</text>
+</svg>

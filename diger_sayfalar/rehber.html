@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bitcoin, Ethereum, blokzincir temelleri, varlık risk karşılaştırması ve kripto güvenlik kontrol listesi.">
+  <title>Kripto Rehberi | FinRota - Kişisel Bütçe &amp; Kripto Rehberi</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="FinRota Ana Sayfa">
+        <span class="brand-badge" aria-hidden="true">FR</span>
+        <span>FinRota</span>
+      </a>
+      <nav aria-label="Ana menü">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="butce.html">Bütçe Takip</a></li>
+          <li><a href="hesaplayici.html">Hesaplayıcı</a></li>
+          <li><a href="rehber.html" class="active" aria-current="page">Kripto Rehberi</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">🌙 Koyu Tema</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menüyü aç veya kapat">☰ Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Kripto ve Finans Okuryazarlığı Rehberi</h1>
+        <p>Temel kavramları sade bir dille öğren, varlık sınıflarının risk profillerini karşılaştır ve güvenlik kontrol listeni tamamla.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card-grid-3">
+        <article class="guide-card">
+          <img src="../images/btc-guide.svg" alt="Bitcoin ve blokzincir kayıt defteri illüstrasyonu" width="600" height="320">
+          <div class="guide-card-body">
+            <h3>Bitcoin &amp; Blokzincir</h3>
+            <p>2009 yılında ortaya çıkan ilk merkeziyetsiz kripto varlıktır. İşlemler, değiştirilemez bir dağıtık kayıt defteri olan blokzincirde saklanır.</p>
+          </div>
+        </article>
+        <article class="guide-card">
+          <img src="../images/eth-guide.svg" alt="Ethereum ve akıllı sözleşme illüstrasyonu" width="600" height="320">
+          <div class="guide-card-body">
+            <h3>Ethereum &amp; Akıllı Sözleşme</h3>
+            <p>Koşullar sağlandığında otomatik çalışan yazılımlar (akıllı sözleşmeler) ve merkeziyetsiz uygulamalar geliştirilmesine olanak tanır.</p>
+          </div>
+        </article>
+        <article class="guide-card">
+          <img src="../images/security-shield.svg" alt="Kripto cüzdan güvenliği kalkanı illüstrasyonu" width="600" height="320">
+          <div class="guide-card-body">
+            <h3>Temel Cüzdan Güvenliği</h3>
+            <p>Kurtarma (tohum) kelimelerini asla dijital ortamda paylaşma, güçlü ve benzersiz parola kullan ve iki aşamalı doğrulamayı (2FA) aç.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Genel Varlık &amp; Risk Karşılaştırması</h2>
+            <p>Farklı tasarruf ve yatırım araçlarının genel likidite ve oynaklık (volatilite) düzeyleri.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Araç / Kavram</th>
+                <th scope="col">Genel Risk Düzeyi</th>
+                <th scope="col">Oynaklık (Volatilite)</th>
+                <th scope="col">Temel Amaç</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Vadesiz / Acil Durum Fonu</td><td>Düşük</td><td>Çok Düşük</td><td>Beklenmedik harcamalara hızlı erişim</td></tr>
+              <tr><td>Vadeli Mevduat</td><td>Düşük</td><td>Düşük</td><td>Kısa/orta vadeli sabit getiri planı</td></tr>
+              <tr><td>Hisse Senedi Fonları</td><td>Orta</td><td>Orta / Yüksek</td><td>Uzun vadeli büyüme ve çeşitlendirme</td></tr>
+              <tr><td>Stabilcoin (Örn. USD endeksli)</td><td>Orta</td><td>Düşük (Endeksli)</td><td>Kripto ekosisteminde değer koruma</td></tr>
+              <tr><td>Bitcoin / Büyük Kripto Varlıklar</td><td>Yüksek</td><td>Yüksek</td><td>Yüksek risk–getiri profili</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <h2 style="font-size:1.35rem;">Dijital Güvenlik Kontrol Listesi</h2>
+        <p id="securityProgress" style="font-weight:700;color:var(--primary);margin-top:0.4rem;" aria-live="polite">Güvenlik kontrolü: 0 / 6 madde tamamlandı</p>
+        <ul class="checklist" id="securityChecklist">
+          <li><label><input type="checkbox"><span>Tüm hesaplarda iki aşamalı doğrulama (2FA) aktif</span></label></li>
+          <li><label><input type="checkbox"><span>Her platform için farklı ve güçlü parola kullanılıyor</span></label></li>
+          <li><label><input type="checkbox"><span>Kurtarma kelimeleri çevrimdışı ortamda saklanıyor</span></label></li>
+          <li><label><input type="checkbox"><span>Oltalama (phishing) bağlantılarına karşı adres kontrol ediliyor</span></label></li>
+          <li><label><input type="checkbox"><span>Kaybetmeyi göze alamayacağım tutarla işlem yapmıyorum</span></label></li>
+          <li><label><input type="checkbox"><span>Cihaz ve tarayıcı güncellemeleri düzenli yapılıyor</span></label></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 FinRota — Kişisel Bütçe &amp; Kripto Eğitim Rehberi | Bilal Erdoğdu (25151513020)</p>
+      <div class="footer-links">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="butce.html">Bütçe Takip</a>
+        <a href="hesaplayici.html">Hesaplayıcı</a>
+        <a href="rehber.html">Rehber</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/script.js"></script>
+</body>
+</html>
